@@ -1,0 +1,18 @@
+node_modules
+build
+target
+*.iml
+.idea
+.vscode
+*.swp
+*.swo
+.git
+.gitignore
+README.md
+docs/
+.github
+.gitlab-ci.yml
+Dockerfile*
+docker-compose*
+.dockerignore
+# Docker Setup für Backend
