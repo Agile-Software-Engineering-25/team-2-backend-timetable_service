@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "version": "1.0.1",
+    "generated": "2025-08-25",
+    "notes": "Umfangreiche Mock-Daten für Stundenplan-Service mit korrekten Mail-Endungen"
+  },
+
+  "users": [
+    { "id": "u-s-1001", "linkedEntityId": "s-1001", "role": "STUDENT", "username": "alex.mueller" },
+    { "id": "u-s-1002", "linkedEntityId": "s-1002", "role": "STUDENT", "username": "fatima.yilmaz" },
+    { "id": "u-s-1003", "linkedEntityId": "s-1003", "role": "STUDENT", "username": "jonas.weber" },
+    { "id": "u-s-1004", "linkedEntityId": "s-1004", "role": "STUDENT", "username": "amara.diallo" },
+    { "id": "u-s-1005", "linkedEntityId": "s-1005", "role": "STUDENT", "username": "lukas.klein" },
+    { "id": "u-d-2001", "linkedEntityId": "d-2001", "role": "DOZENT", "username": "jana.roth" },
+    { "id": "u-d-2002", "linkedEntityId": "d-2002", "role": "DOZENT", "username": "minh.nguyen" },
+    { "id": "u-d-2003", "linkedEntityId": "d-2003", "role": "DOZENT", "username": "eva.schneider" },
+    { "id": "u-d-2004", "linkedEntityId": "d-2004", "role": "DOZENT", "username": "paul.fischer" },
+    { "id": "u-admin-1", "linkedEntityId": null, "role": "ADMIN", "username": "admin" }
+  ],
+
+  "studenten": [
+    { "id": "s-1001", "matrikelNr": "20250001", "name": "Alex Müller",   "semester": 3, "studiengang": "Informatik",   "email": "alex.mueller@stud-hochschule.de" },
+    { "id": "s-1002", "matrikelNr": "20250002", "name": "Fatima Yilmaz", "semester": 1, "studiengang": "Data Science", "email": "fatima.yilmaz@stud-hochschule.de" },
+    { "id": "s-1003", "matrikelNr": "20250003", "name": "Jonas Weber",   "semester": 5, "studiengang": "Informatik",   "email": "jonas.weber@stud-hochschule.de" },
+    { "id": "s-1004", "matrikelNr": "20250004", "name": "Amara Diallo",  "semester": 2, "studiengang": "Wirtschaftsinformatik", "email": "amara.diallo@stud-hochschule.de" },
+    { "id": "s-1005", "matrikelNr": "20250005", "name": "Lukas Klein",   "semester": 7, "studiengang": "Informatik",   "email": "lukas.klein@stud-hochschule.de" }
+  ],
+
+  "dozenten": [
+    { "id": "d-2001", "name": "Prof. Dr. Jana Roth",    "email": "jana.roth@doz-hochschule.de" },
+    { "id": "d-2002", "name": "Dr. Minh Nguyen",        "email": "minh.nguyen@doz-hochschule.de" },
+    { "id": "d-2003", "name": "M.Sc. Eva Schneider",    "email": "eva.schneider@doz-hochschule.de" },
+    { "id": "d-2004", "name": "Prof. Dr. Paul Fischer", "email": "paul.fischer@doz-hochschule.de" }
+  ],
+
+  "raeume": [
+    { "id": "r-3001", "bezeichnung": "E32", "kapazitaet": 120, "gebaeude": "B836" },
+    { "id": "r-3002", "bezeichnung": "E12", "kapazitaet": 24,  "gebaeude": "B835" },
+    { "id": "r-3003", "bezeichnung": "E05", "kapazitaet": 40,  "gebaeude": "B836" },
+    { "id": "r-3004", "bezeichnung": "E21", "kapazitaet": 80,  "gebaeude": "B835" },
+    { "id": "r-3005", "bezeichnung": "E45", "kapazitaet": 200, "gebaeude": "B836" }
+  ],
+
+  "kurse": [
+    { "id": "c-4001", "code": "INF101", "titel": "Programmierung I",        "typ": "VORLESUNG", "dozentId": "d-2001" },
+    { "id": "c-4002", "code": "DS210",  "titel": "Statistik",               "typ": "UEBUNG",    "dozentId": "d-2002" },
+    { "id": "c-4003", "code": "INF330", "titel": "Software Engineering",    "typ": "PRAKTIKUM", "dozentId": "d-2003" },
+    { "id": "c-4004", "code": "INF150", "titel": "Algorithmen Tutorium",    "typ": "TUTORIUM",  "dozentId": "d-2003" },
+    { "id": "c-4005", "code": "INF101K","titel": "Programmierung I Klausur","typ": "KLAUSUR",   "dozentId": "d-2001" },
+    { "id": "c-4006", "code": "WI205",  "titel": "Datenbanken",             "typ": "VORLESUNG", "dozentId": "d-2004" },
+    { "id": "c-4007", "code": "WI210",  "titel": "Projektmanagement",       "typ": "SEMINAR",   "dozentId": "d-2004" }
+  ],
+
+  "veranstaltungen": [
+    {
+      "id": "v-5001",
+      "courseId": "c-4001",
+      "raumId": "r-3001",
+      "wochentag": "TUESDAY",
+      "start": "2025-10-21T10:00:00",
+      "ende":  "2025-10-21T12:00:00",
+      "rhythmus": "WEEKLY"
+    },
+    {
+      "id": "v-5002",
+      "courseId": "c-4002",
+      "raumId": "r-3003",
+      "wochentag": "WEDNESDAY",
+      "start": "2025-10-22T14:00:00",
+      "ende":  "2025-10-22T16:00:00",
+      "rhythmus": "BIWEEKLY"
+    },
+    {
+      "id": "v-5003",
+      "courseId": "c-4003",
+      "raumId": "r-3002",
+      "wochentag": "THURSDAY",
+      "start": "2025-10-23T09:00:00",
+      "ende":  "2025-10-23T12:00:00",
+      "rhythmus": "WEEKLY"
+    },
+    {
+      "id": "v-5004",
+      "courseId": "c-4004",
+      "raumId": "r-3003",
+      "wochentag": "MONDAY",
+      "start": "2025-10-20T16:00:00",
+      "ende":  "2025-10-20T18:00:00",
+      "rhythmus": "WEEKLY"
+    },
+    {
+      "id": "v-5005",
+      "courseId": "c-4005",
+      "raumId": "r-3005",
+      "wochentag": "FRIDAY",
+      "start": "2026-02-13T10:00:00",
+      "ende":  "2026-02-13T12:00:00",
+      "rhythmus": "ONCE"
+    },
+    {
+      "id": "v-5006",
+      "courseId": "c-4006",
+      "raumId": "r-3004",
+      "wochentag": "THURSDAY",
+      "start": "2025-10-23T13:00:00",
+      "ende":  "2025-10-23T15:00:00",
+      "rhythmus": "WEEKLY"
+    },
+    {
+      "id": "v-5007",
+      "courseId": "c-4007",
+      "raumId": "r-3002",
+      "wochentag": "FRIDAY",
+      "start": "2025-10-24T09:00:00",
+      "ende":  "2025-10-24T11:00:00",
+      "rhythmus": "WEEKLY"
+    },
+    {
+      "id": "v-5008",
+      "courseId": "c-4001",
+      "raumId": "r-3003",
+      "wochentag": "TUESDAY",
+      "start": "2025-10-21T11:00:00",
+      "ende":  "2025-10-21T12:00:00",
+      "rhythmus": "WEEKLY",
+      "hinweis": "Testfall: Überschneidung mit v-5001"
+    }
+  ],
+
+  "stundenplaene": [
+    { "id": "sp-6001", "studentId": "s-1001", "veranstaltungsIds": ["v-5001", "v-5002", "v-5004"] },
+    { "id": "sp-6002", "studentId": "s-1002", "veranstaltungsIds": ["v-5001", "v-5003", "v-5006"] },
+    { "id": "sp-6003", "studentId": "s-1003", "veranstaltungsIds": ["v-5003", "v-5005"] },
+    { "id": "sp-6004", "studentId": "s-1004", "veranstaltungsIds": ["v-5007"] },
+    { "id": "sp-6005", "studentId": "s-1005", "veranstaltungsIds": ["v-5001", "v-5006", "v-5008"] }
+  ]
+}

@@ -116,3 +116,34 @@ The project uses the following key dependencies:
 - `spring-boot-starter-security`: For securing the application with basic authentication.
 - `springdoc-openapi-ui`: For generating OpenAPI documentation and Swagger UI.
 - `spring-boot-starter-actuator`: For monitoring and managing the application.
+
+## Mock Data
+
+To support development and testing without real data sources, the project includes predefined **mock data**.
+
+### Location
+The file is located at: `src/main/resources/mock/mock-data.json`
+
+### Contents
+The mock data includes:
+- Students (with email addresses ending in `@stud-hochschule.de`)
+- Lecturers (with email addresses ending in `@doz-hochschule.de`)
+- Rooms (names like `E32`, buildings `B835`/`B836`)
+- Courses and different event types (lecture, exercise, lab, tutorial, exam, seminar)
+- Example timetables linking students to events
+- User roles (STUDENT, DOZENT, ADMIN) to simulate authentication
+
+### Configuration
+
+The class `MockDataConfig.java` (located in `src/main/java/com/ase/userservice/config/`)
+is responsible for loading the file `mock-data.json`.
+
+- It uses Jackson (`ObjectMapper`) to read the JSON file and exposes it as a Spring bean (`Map<String,Object>`).
+- The configuration is only active when the property `mock.enabled=true` is set (for example via `application.yaml` or as a JVM/system property).
+- This allows the application to switch easily between **real data** (database/services) and **mock data** (JSON file).
+
+Example (application.yaml):
+
+```yaml
+mock:
+  enabled: true
